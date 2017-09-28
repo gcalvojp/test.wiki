@@ -1,0 +1,21 @@
+#+TITLE: Example .org file
+#+AUTHOR: Bastien
+#+DATE: 2012-09-08 sam.
+
+* Make a new website for orgmode.org
+** TODO Make screenshots :tag:tog:tug:
+   DEADLINE: <2017-02-05 Sun 19:00> SCHEDULED: <2012-09-07 ven.>
+
+Note content
+
+** NEXT [#A] Add them to the website
+   SCHEDULED: <2012-09-08 sam.>
+
+** NEXT Publish the new website
+   DEADLINE: <2012-09-09 dim.>
+
+* Plain-text tables and spreadsheet
+* Working with source code
+* Editor: http://mooz.github.io/org-js/ -- http://markup.rocks/
+* Tools: http://orgmode.org/worg/org-tools/
+* Read later: http://doc.norang.ca/org-mode.html
