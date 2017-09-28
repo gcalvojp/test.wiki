@@ -1,1 +1,10 @@
 Hello
+
+
+https://github.com/gcalvojp/test/wiki/package.json =>       https://raw.githubusercontent.com/wiki/gcalvojp/test/package.json
+                                                            https://raw.githubusercontent.com/gcalvojp/test.wiki/master/package.json
+
+https://github.com/gcalvojp/test/raw/master/package.json => https://raw.githubusercontent.com/gcalvojp/test/master/package.json
+                                                            https://raw.githubusercontent.com/gcalvojp/test.wiki/master/package.json
+
+https://github.com/gcalvojp/test/raw/master/foobar/red/red.md
