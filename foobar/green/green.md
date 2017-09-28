@@ -1,3 +1,5 @@
 # Green
 
 green
+
+![](foobar.png)
