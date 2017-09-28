@@ -3,6 +3,6 @@
 - one
 - [two](https://google.com/)
 - three
-- [red](red.md)
-- [green](green.md)
-- [blue](blue.md)
+- [red](red)
+- [green](green)
+- [blue](blue)
