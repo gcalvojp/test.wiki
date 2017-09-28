@@ -1,0 +1,11 @@
+===
+reStructuredText
+===
+
+Loremp ipsum.
+
+
+reStructuredText
+---
+
+Loremp *ipsum*.
