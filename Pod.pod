@@ -1,0 +1,3 @@
+=head1 Pod
+
+Lorem B<ipsumB>.
