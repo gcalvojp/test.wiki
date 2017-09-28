@@ -1,0 +1,7 @@
+= MediaWiki
+
+Lorem ipsum.
+
+== MediaWiki
+
+Lorem ipsum.
