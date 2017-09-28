@@ -8,3 +8,6 @@
 - [blue](blue)
 - [hello](hello)
 - [hello.txt](hello.txt)
+- [bye](bye)
+- [bye.txt](bye.txt)
+- [foo/bye.txt](foo/bye.txt)
