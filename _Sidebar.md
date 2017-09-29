@@ -7,3 +7,7 @@
 - [foobar/green/foobar.png](foobar/green/foobar.png)
 
 ![](wiki_history_table.png)
+
+---
+
+![](foobar/green/foobar.png)
