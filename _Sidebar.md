@@ -1,13 +1,6 @@
-- custom
-- **sidebar**
-- one
-- [two](https://google.com/)
-- three
+- [*g*](https://google.com/)
 - [red](red)
 - [green](green)
 - [blue](blue)
-- [hello](hello)
 - [hello.txt](hello.txt)
-- [bye](bye)
-- [bye.txt](bye.txt)
 - [foo/bye.txt](foo/bye.txt)
