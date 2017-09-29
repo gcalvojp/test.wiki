@@ -4,3 +4,4 @@
 - [blue](blue)
 - [hello.txt](hello.txt)
 - [foo/bye.txt](foo/bye.txt)
+- [foobar/green/foobar.png](foobar/green/foobar.png)
